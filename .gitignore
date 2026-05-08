@@ -1,0 +1,11 @@
+# Power BI
+*.tmp
+*.bak
+
+# SQL Server
+*.mdf
+*.ldf
+
+# System files
+Thumbs.db
+.DS_Store
