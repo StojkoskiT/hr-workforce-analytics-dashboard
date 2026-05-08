@@ -116,7 +116,7 @@ Work-life balance showed visible relationships with attrition trends.
 
 1. Clone the Repository
 
-git clone https://github.com/YOUR_USERNAME/hr-workforce-analytics-dashboard.git
+git clone https://github.com/StojkoskiT/hr-workforce-analytics-dashboard.git
 
 Open the project folder in VS Code.
 
